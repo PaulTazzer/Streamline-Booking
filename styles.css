@@ -1,0 +1,136 @@
+*{
+    font-family: "Inter", sans-serif;
+    font-style: oblique ;
+    padding: 0;
+    margin: 0;
+}
+
+
+
+button{
+    display: inline-block;
+    padding:10px 20px;
+    background-color: #FF69B4;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+.hero-section {
+    position: fixed; /* Positions relative to the browser window */
+    top: 0;          /* Aligns to the very top edge */
+    left: 0;         /* Aligns to the very left edge */
+    width: 300px;    /* Set a specific width so it doesn't cover the whole screen */
+    height: 200px;   /* Set a specific height */
+    z-index: 100;    
+    background-color: #FFB6C1; 
+}
+
+span{
+    font-size: 35px;
+    font-weight: 800;
+    color: #000000;
+}
+
+.flex-container {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.container{
+    
+    align-items:  center ;
+    gap: 8px; 
+    display: flex;
+    justify-content: center;
+    flex-direction: initial;
+    padding: 20px;
+}
+
+.module {
+  line-clamp:  initial;
+}
+
+.line-clamp {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;  
+  overflow: hidden;
+}
+
+.card{
+    flex: auto;
+    padding-bottom: 50px;
+    background: linear-gradient(135deg,#8d5efc, #623bce );
+    border-radius: 20px;
+    max-height: 500px;
+    width: 900px;
+    left: 25%;
+    top: 25%;
+    transition: ease-in-out 0.6s;
+    flex: 1; 
+    border: 0px solid #cccccc;
+    padding: 15px;
+    box-shadow: 2px 2px 5px rgba(0.1, 0.1, 0.1, 0.1);
+    display: flex;
+    flex-direction: column; /* Stack the card's inner content vertically */
+    height: 100%;
+}
+
+.card-text {
+  font-size: 17px;
+  position: absolute;
+  left: 50px;
+  top: 150px;
+  line-height: 1.5;
+}
+
+h1{
+    color: #8d5efc;
+    text-align: center;
+    text-decoration: wavy;
+    text-indent: 200px;
+    font-family: "Inter", sans-serif;
+    text-decoration-color: #7fffd4;
+}
+
+span{
+    color: #FF1493;
+}
+
+img{
+    border-radius: 20px 20px 0 0;
+    margin-top: 0px;
+    margin-bottom: 30px;
+    height: 50%;
+    width: 100%;
+}
+.card-content{
+    text-align: start;
+    flex-grow: 1; 
+    line-clamp: inherit;
+    -webkit-line-clamp: 2;
+    display: inline-block;
+    -webkit-line-clamp: 20;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    white-space: initial;
+    text-overflow: ellipsis;
+}
+.card-img{
+    padding-left: unset;
+
+}
+h2{
+    text-align: center;
+    font-weight: 500;
+    font-family: cursive;
+}
